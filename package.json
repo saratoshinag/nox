@@ -1,0 +1,17 @@
+{
+  "name": "searchnearn",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:server": "npm -w apps/gameserver run dev",
+    "dev:client": "npm -w apps/client run dev",
+    "smoke": "npm -w apps/gameserver run smoke",
+    "simcheck": "npm -w apps/gameserver run simcheck",
+    "typecheck": "npm -w packages/sim run typecheck && npm -w apps/gameserver run typecheck && npm -w apps/client run typecheck",
+    "abilitycheck": "npm -w apps/gameserver run abilitycheck"
+  }
+}

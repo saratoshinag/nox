@@ -1,0 +1,24 @@
+{
+  "name": "@sne/gameserver",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "smoke": "tsx src/smoke.ts",
+    "simcheck": "tsx src/simcheck.ts",
+    "typecheck": "tsc --noEmit",
+    "abilitycheck": "tsx src/abilitycheck.ts"
+  },
+  "dependencies": {
+    "@colyseus/schema": "^2.0.0",
+    "@sne/sim": "*",
+    "colyseus": "^0.15.0",
+    "colyseus.js": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
